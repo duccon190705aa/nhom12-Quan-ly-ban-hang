@@ -1,0 +1,426 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formloaisach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formloaisach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formchitietphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formnhanvien.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formnhanvien.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|C:\\Users\\ASUS\\source\\repos\\QuanLySach\\formnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formkhachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formkhachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/DESKTOP_SH3T623/QuanLyBanSach/True/SqlTable/dbo.LoaiSach.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\sqlconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:sqlconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formdangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formdangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|c:\\users\\asus\\source\\repos\\quanlysach\\formsach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401AD539-EEAC-4364-8D81-AC24225ECF4E}|QuanLySach.csproj|solutionrelative:formsach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormSach.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormSach.cs",
+              "RelativeDocumentMoniker": "FormSach.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormSach.cs",
+              "RelativeToolTip": "FormSach.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAswPAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:23:15.416Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormMain.cs",
+              "RelativeDocumentMoniker": "FormMain.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormMain.cs",
+              "RelativeToolTip": "FormMain.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAwLoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:25:05.856Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormHoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormHoaDon.cs",
+              "RelativeDocumentMoniker": "FormHoaDon.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormHoaDon.cs",
+              "RelativeToolTip": "FormHoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:46:57.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormChiTietPhieuNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietPhieuNhap.cs",
+              "RelativeDocumentMoniker": "FormChiTietPhieuNhap.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietPhieuNhap.cs [Design]",
+              "RelativeToolTip": "FormChiTietPhieuNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:09:24.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormNhanVien.cs",
+              "RelativeDocumentMoniker": "FormNhanVien.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormNhanVien.cs",
+              "RelativeToolTip": "FormNhanVien.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:56:05.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormKhachHang.cs",
+              "RelativeDocumentMoniker": "FormKhachHang.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormKhachHang.cs*",
+              "RelativeToolTip": "FormKhachHang.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:00:53.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormHoaDon.cs",
+              "RelativeDocumentMoniker": "FormHoaDon.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormHoaDon.cs [Design]",
+              "RelativeToolTip": "FormHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:34:18.088Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormLoaiSach.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormLoaiSach.cs",
+              "RelativeDocumentMoniker": "FormLoaiSach.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormLoaiSach.cs",
+              "RelativeToolTip": "FormLoaiSach.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAawEAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T03:21:03.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormMain.cs",
+              "RelativeDocumentMoniker": "FormMain.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormMain.cs [Design]",
+              "RelativeToolTip": "FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:16:38.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormChiTietHoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "FormChiTietHoaDon.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietHoaDon.cs",
+              "RelativeToolTip": "FormChiTietHoaDon.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAswLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:29:24.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormChiTietHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "FormChiTietHoaDon.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietHoaDon.cs [Design]",
+              "RelativeToolTip": "FormChiTietHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:20:28.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormChiTietPhieuNhap.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietPhieuNhap.cs",
+              "RelativeDocumentMoniker": "FormChiTietPhieuNhap.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormChiTietPhieuNhap.cs",
+              "RelativeToolTip": "FormChiTietPhieuNhap.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAswLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:04:16.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormPhieuNhap.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormPhieuNhap.cs",
+              "RelativeDocumentMoniker": "FormPhieuNhap.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormPhieuNhap.cs",
+              "RelativeToolTip": "FormPhieuNhap.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:55:36.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormPhieuNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormPhieuNhap.cs",
+              "RelativeDocumentMoniker": "FormPhieuNhap.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormPhieuNhap.cs [Design]",
+              "RelativeToolTip": "FormPhieuNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:34:15.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "FormDangNhap.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormDangNhap.cs [Design]",
+              "RelativeToolTip": "FormDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:28:35.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormKhachHang.cs",
+              "RelativeDocumentMoniker": "FormKhachHang.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormKhachHang.cs [Design]*",
+              "RelativeToolTip": "FormKhachHang.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:05:04.089Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormSach.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormSach.cs",
+              "RelativeDocumentMoniker": "FormSach.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormSach.cs [Design]",
+              "RelativeToolTip": "FormSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:16:15.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormNhanVien.cs",
+              "RelativeDocumentMoniker": "FormNhanVien.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormNhanVien.cs [Design]",
+              "RelativeToolTip": "FormNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:20:42.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormNhanVien.resx",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormNhanVien.resx",
+              "RelativeDocumentMoniker": "FormNhanVien.resx",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormNhanVien.resx",
+              "RelativeToolTip": "FormNhanVien.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-20T10:30:26.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormKhachHang.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormKhachHang.Designer.cs",
+              "RelativeDocumentMoniker": "FormKhachHang.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormKhachHang.Designer.cs",
+              "RelativeToolTip": "FormKhachHang.Designer.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAYwJAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:16:49.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "dbo.LoaiSach.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/DESKTOP_SH3T623/QuanLyBanSach/True/SqlTable/dbo.LoaiSach.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/DESKTOP_SH3T623/QuanLyBanSach/True/SqlTable/dbo.LoaiSach.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-20T03:27:02.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormDangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "FormDangNhap.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormDangNhap.cs",
+              "RelativeToolTip": "FormDangNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:54:22.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SqlConnection.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\SqlConnection.cs",
+              "RelativeDocumentMoniker": "SqlConnection.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\SqlConnection.cs",
+              "RelativeToolTip": "SqlConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:53:41.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormDangNhap.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormDangNhap.Designer.cs",
+              "RelativeDocumentMoniker": "FormDangNhap.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormDangNhap.Designer.cs",
+              "RelativeToolTip": "FormDangNhap.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:35:39.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormSach.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormSach.Designer.cs",
+              "RelativeDocumentMoniker": "FormSach.Designer.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLySach\\FormSach.Designer.cs",
+              "RelativeToolTip": "FormSach.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:22:39.322Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
